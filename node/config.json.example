@@ -1,0 +1,11 @@
+{
+  "data_dir": "./data",
+  "node_name": "NodeX",
+  "node_address": "YOUR_NODE_ADDRESS",
+  "private_key_file": "./keys/node_private.key",
+  "public_key_file": "./keys/node_public.key",
+  "p2p_port": 9001,
+  "api_port": 9000,
+  "p2p_host": "0.0.0.0",
+  "seed_peers": ["seed.example.com:9001"]
+}

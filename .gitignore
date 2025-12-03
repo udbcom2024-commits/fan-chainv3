@@ -1,0 +1,24 @@
+# 敏感目录 - 不开源
+addr/
+history/
+backups/
+
+# 数据和日志
+node/data/
+*.log
+output.log
+
+# 编译产物
+*.exe
+fan-chain
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 内部文档（含敏感信息）
+fan.md
+STORAGE.md
+CHANGELOG.md
+OPERATIONS.md
+node/CONFIG_GUIDE.md
